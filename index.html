@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>With Love Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <a class="logo" href="#home" aria-label="With Love Bakery">
+          <img src="./assets/bakery-logo.png" alt="With Love Bakery" />
+        </a>
+
+        <nav class="nav" aria-label="Основна навігація">
+          <a href="#home">Головна</a>
+          <a class="active" href="#about">Про нас</a>
+          <a href="#catalog">Каталог</a>
+          <a href="#offers">Спеціальні пропозиції</a>
+        </nav>
+
+        <a class="contact" href="#contacts">Контакти</a>
+
+        <button class="menu" type="button" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <nav class="mobile-nav" aria-label="Мобільна навігація">
+        <a href="#home">Головна</a>
+        <a href="#about">Про нас</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#offers">Спеціальні пропозиції</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="visual" aria-hidden="true">
+          <img class="hero-art" src="./assets/bakery-hero-group.png" alt="" />
+        </div>
+
+        <div class="content">
+          <img class="content-star content-star-small" src="./assets/star-small.png" alt="" aria-hidden="true" />
+          <img class="content-star content-star-large" src="./assets/star-large.png" alt="" aria-hidden="true" />
+          <h1 id="hero-title">Celebration Cakes</h1>
+          <p>
+            With Love Bakery - ваш надійний партнер у створенні найчарівніших
+            тортів на будь-який випадок! Наша пекарня спеціалізується на
+            виготовленні тортів на замовлення, які стають втіленням вашої
+            фантазії та мрії.
+          </p>
+          <a class="cta" href="#catalog">Каталог</a>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div>
+          <p class="eyebrow">Про нас</p>
+          <h2>Домашня ніжність у святковій формі</h2>
+        </div>
+        <p>
+          Ми створюємо торти для днів народження, весіль, сімейних вечорів і
+          теплих маленьких приводів. Кожен десерт збираємо під конкретну подію:
+          смак, декор, розмір і настрій узгоджуємо перед випіканням.
+        </p>
+        <div class="about-stats">
+          <span><b>24+</b> смаки</span>
+          <span><b>48 год</b> мінімальний термін</span>
+          <span><b>100%</b> ручна робота</span>
+        </div>
+      </section>
+
+      <section class="section catalog" id="catalog">
+        <div class="section-head">
+          <p class="eyebrow">Каталог</p>
+          <h2>Торти для особливих моментів</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img src="./assets/cake-crop.png" alt="Ягідний торт" />
+            <h3>Berry Cloud</h3>
+            <p>Ванільний бісквіт, вершковий крем, чорниця та ожина.</p>
+            <span>від 1200 грн</span>
+          </article>
+          <article class="card">
+            <img src="./assets/cake-crop.png" alt="Весільний торт" />
+            <h3>Wedding Pearl</h3>
+            <p>Ніжний білий декор, легкий крем і персональний topper.</p>
+            <span>від 1800 грн</span>
+          </article>
+          <article class="card">
+            <img src="./assets/cake-crop.png" alt="Міні торт" />
+            <h3>Mini Love</h3>
+            <p>Компактний торт для камерних свят і подарунків.</p>
+            <span>від 650 грн</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section offers" id="offers">
+        <div class="offer-panel">
+          <p class="eyebrow">Спеціальні пропозиції</p>
+          <h2>Сет дегустації перед замовленням</h2>
+          <p>
+            Оберіть 4 начинки, спробуйте їх удома та замовте торт уже з
+            впевненістю у смаку. Вартість дегустації врахуємо у фінальному
+            замовленні.
+          </p>
+          <a class="cta" href="#contacts">Замовити дегустацію</a>
+        </div>
+      </section>
+
+      <section class="section order">
+        <div class="section-head">
+          <p class="eyebrow">Як замовити</p>
+          <h2>Три прості кроки</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <b>01</b>
+            <h3>Опишіть подію</h3>
+            <p>Напишіть дату, кількість гостей і бажаний стиль торта.</p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Обираємо смак</h3>
+            <p>Порадимо начинку, вагу, декор і зручний формат доставки.</p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Готуємо з любов'ю</h3>
+            <p>Випікаємо, декоруємо і передаємо готовий десерт у день свята.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer" id="contacts">
+        <a class="logo footer-logo" href="#home">
+          <img src="./assets/bakery-logo.png" alt="With Love Bakery" />
+        </a>
+        <div>
+          <h2>Контакти</h2>
+          <a href="tel:+380000000000">+380 00 000 00 00</a>
+          <a href="mailto:hello@withlovebakery.ua">hello@withlovebakery.ua</a>
+        </div>
+        <div>
+          <h2>Графік</h2>
+          <p>Пн-Сб: 09:00-19:00</p>
+          <p>Нд: за попереднім записом</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
